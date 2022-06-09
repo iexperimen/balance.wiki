@@ -1,5 +1,5 @@
 # Welcome to the balance-metamask widgets wiki!
-Product widget by [@iExperiment](https://bit.ly/iExperiment)
+Project widget by [@iExperiment](https://bit.ly/iExperiment)
 
 ## Now you can easily view the contents of the metamask wallet
 
