@@ -11,6 +11,6 @@ This is a widget that makes it easy for you to see the contents of your wallet. 
 ### Want the assets?
 
 Follow me :
->Twitter : **@iexperimen**
+>Twitter : **[@iexperimen](https://twitter.com/iexperimen)**
 
->Instagram : **@official.iexperiment**
+>Instagram : **[@official.iexperiment](https://instagram.com/official.iexperiment)**
