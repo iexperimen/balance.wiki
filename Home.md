@@ -8,9 +8,18 @@ This is a widget that makes it easy for you to see the contents of your wallet. 
 ### Embed widgets?
 `<iframe border="0" width="100%" height="100%" src="https://icollector.000webhostapp.com/widget/balance/"></iframe>`
 
-### Want the assets?
+# Want the assets?
 
-Follow me :
+### Follow Us
 >Twitter : **[@iexperimen](https://twitter.com/iexperimen)**
 
 >Instagram : **[@official.iexperiment](https://instagram.com/official.iexperiment)**
+
+>Facebook : **[@iexperimen](https://facebook.com/iexperimen)**
+
+>Tiktok : **[@iexperimen](https://tiktok.com/@iexperimen)**
+
+## More
+>Codepen : **[@iexperimen](https://codepen.io/iexperimen)**
+
+>Youtube : **[@iexperimen](https://www.youtube.com/channel/UCpgQmwf24f73ij_G1LfqCiA)**
